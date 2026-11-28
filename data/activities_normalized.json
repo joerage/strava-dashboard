@@ -16391,5 +16391,31 @@
     "start_date_local": "2026-11-27T14:37:05Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 28303.4,
+    "elevation_gain": 265.0,
+    "id": "21156145224",
+    "moving_time": 3791.0,
+    "name": "Zwift - Velo A-024",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-28T10:24:00Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 2025.0,
+    "elevation_gain": 0.0,
+    "id": "21157956740",
+    "moving_time": 2351.0,
+    "name": "Afternoon Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-11-28T14:08:13Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
