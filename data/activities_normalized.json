@@ -16430,5 +16430,18 @@
     "start_date_local": "2026-11-29T14:08:24Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 35877.0,
+    "elevation_gain": 55.0,
+    "id": "21196818416",
+    "moving_time": 3714.0,
+    "name": "Zwift - Velo A-025",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-01T19:39:22Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
