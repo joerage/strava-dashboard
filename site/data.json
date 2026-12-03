@@ -8854,6 +8854,13 @@
       "subtype": "VirtualRide",
       "type": "VirtualRide",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 17,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -17847,6 +17854,15 @@
           "distance": 8020.9,
           "elevation_gain": 17.0,
           "moving_time": 2458.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21208446213"
+          ],
+          "count": 1,
+          "distance": 12250.3,
+          "elevation_gain": 13.0,
+          "moving_time": 3672.0
         }
       },
       "Snowboard": {
@@ -20181,7 +20197,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:56:24.316480+00:00",
+  "generated_at": "2026-12-03T17:03:39.514735+00:00",
   "other_bucket": "OtherSports",
   "repo": "joerage/strava-dashboard",
   "source": "strava",
