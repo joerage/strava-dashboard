@@ -16456,5 +16456,31 @@
     "start_date_local": "2026-12-02T17:45:00Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 34194.6,
+    "elevation_gain": 53.0,
+    "id": "21221270050",
+    "moving_time": 3677.0,
+    "name": "Zwift - Intervals icu: V\u00e9lo A-026 (Low Cadence)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-03T19:40:51Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21221484191",
+    "moving_time": 890.0,
+    "name": "Evening Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-03T20:50:38Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
