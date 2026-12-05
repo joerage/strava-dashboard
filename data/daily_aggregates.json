@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:22:23.845385+00:00",
+  "generated_at": "2026-12-05T22:11:38.357150+00:00",
   "years": {
     "2011": {
       "Run": {
@@ -9000,6 +9000,15 @@
           "distance": 12250.3,
           "elevation_gain": 13.0,
           "moving_time": 3672.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21231433491"
+          ],
+          "count": 1,
+          "distance": 13583.0,
+          "elevation_gain": 27.0,
+          "moving_time": 4046.0
         }
       },
       "Snowboard": {
@@ -9863,6 +9872,15 @@
           "distance": 2025.0,
           "elevation_gain": 0.0,
           "moving_time": 2351.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21242748778"
+          ],
+          "count": 1,
+          "distance": 1850.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2159.0
         }
       },
       "VirtualRide": {
@@ -10918,6 +10936,15 @@
           "distance": 34194.6,
           "elevation_gain": 53.0,
           "moving_time": 3677.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21239576930"
+          ],
+          "count": 1,
+          "distance": 45372.0,
+          "elevation_gain": 70.0,
+          "moving_time": 4519.0
         }
       },
       "WeightTraining": {
@@ -11316,6 +11343,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 890.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21240165196"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1773.0
         }
       },
       "Workout": {

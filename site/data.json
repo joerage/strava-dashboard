@@ -8875,6 +8875,34 @@
       "subtype": "WeightTraining",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 17,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 9,
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 11,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 16,
+      "subtype": "Swim",
+      "type": "Swim",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -17877,6 +17905,15 @@
           "distance": 12250.3,
           "elevation_gain": 13.0,
           "moving_time": 3672.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21231433491"
+          ],
+          "count": 1,
+          "distance": 13583.0,
+          "elevation_gain": 27.0,
+          "moving_time": 4046.0
         }
       },
       "Snowboard": {
@@ -18740,6 +18777,15 @@
           "distance": 2025.0,
           "elevation_gain": 0.0,
           "moving_time": 2351.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21242748778"
+          ],
+          "count": 1,
+          "distance": 1850.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2159.0
         }
       },
       "VirtualRide": {
@@ -19795,6 +19841,15 @@
           "distance": 34194.6,
           "elevation_gain": 53.0,
           "moving_time": 3677.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21239576930"
+          ],
+          "count": 1,
+          "distance": 45372.0,
+          "elevation_gain": 70.0,
+          "moving_time": 4519.0
         }
       },
       "WeightTraining": {
@@ -20193,6 +20248,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 890.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21240165196"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1773.0
         }
       },
       "Workout": {
@@ -20229,7 +20293,7 @@
       }
     }
   },
-  "generated_at": "2026-12-04T22:22:23.856819+00:00",
+  "generated_at": "2026-12-05T22:11:38.376420+00:00",
   "other_bucket": "OtherSports",
   "repo": "joerage/strava-dashboard",
   "source": "strava",
