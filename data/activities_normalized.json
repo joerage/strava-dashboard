@@ -16547,5 +16547,18 @@
     "start_date_local": "2026-12-06T12:22:31Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 34519.5,
+    "elevation_gain": 53.0,
+    "id": "21280240998",
+    "moving_time": 3613.0,
+    "name": "Zwift - Intervals icu: Velo A-028",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T18:31:11Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
