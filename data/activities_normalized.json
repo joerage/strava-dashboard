@@ -16560,5 +16560,18 @@
     "start_date_local": "2026-12-08T18:31:11Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 11208.5,
+    "elevation_gain": 20.0,
+    "id": "21292605641",
+    "moving_time": 3255.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-09T19:44:51Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
