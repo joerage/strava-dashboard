@@ -16625,5 +16625,31 @@
     "start_date_local": "2026-12-12T09:44:09Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 2000.0,
+    "elevation_gain": 0.0,
+    "id": "21335457852",
+    "moving_time": 2210.0,
+    "name": "Afternoon Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-13T13:17:27Z",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 16385.1,
+    "elevation_gain": 82.0,
+    "id": "21336269012",
+    "moving_time": 4796.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T14:24:27Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
