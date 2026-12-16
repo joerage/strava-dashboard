@@ -16651,5 +16651,31 @@
     "start_date_local": "2026-12-13T14:24:27Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 34414.7,
+    "elevation_gain": 53.0,
+    "id": "21360413356",
+    "moving_time": 3674.0,
+    "name": "Zwift - Intervals icu: Velo A-031",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T17:44:17Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 3205.3,
+    "elevation_gain": 13.0,
+    "id": "21360595131",
+    "moving_time": 934.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T18:49:14Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
