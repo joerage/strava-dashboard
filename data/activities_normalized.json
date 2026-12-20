@@ -16716,5 +16716,31 @@
     "start_date_local": "2026-12-18T17:09:11Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 41720.5,
+    "elevation_gain": 64.0,
+    "id": "21402589721",
+    "moving_time": 4406.0,
+    "name": "Zwift - Intervals icu: Velo A-033 TEST CP20",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T13:47:16Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 2000.0,
+    "elevation_gain": 0.0,
+    "id": "21411747534",
+    "moving_time": 2237.0,
+    "name": "Morning Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-20T10:10:36Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
