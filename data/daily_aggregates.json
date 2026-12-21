@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:07:10.837695+00:00",
+  "generated_at": "2026-12-21T22:25:21.772724+00:00",
   "years": {
     "2011": {
       "Run": {
@@ -9072,6 +9072,15 @@
           "distance": 6286.5,
           "elevation_gain": 10.0,
           "moving_time": 1842.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21414911661"
+          ],
+          "count": 1,
+          "distance": 17294.5,
+          "elevation_gain": 90.0,
+          "moving_time": 5043.0
         }
       },
       "Snowboard": {
