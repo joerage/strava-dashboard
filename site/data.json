@@ -9036,6 +9036,13 @@
       "subtype": "Swim",
       "type": "Swim",
       "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 15,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18119,6 +18126,15 @@
           "distance": 17294.5,
           "elevation_gain": 90.0,
           "moving_time": 5043.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21447885893"
+          ],
+          "count": 1,
+          "distance": 11452.5,
+          "elevation_gain": 54.0,
+          "moving_time": 3334.0
         }
       },
       "Snowboard": {
@@ -20597,7 +20613,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:29:00.471134+00:00",
+  "generated_at": "2026-12-24T20:29:44.702884+00:00",
   "other_bucket": "OtherSports",
   "repo": "joerage/strava-dashboard",
   "source": "strava",
